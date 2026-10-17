@@ -25,6 +25,10 @@ nav_key: home
 
   <ul class="home-news-list">
     <li class="home-news-item">
+      <span class="home-news-date">October 2026:</span>
+      <span>📝 <a href="https://www.nber.org/papers/w35889"><i>Industrial Policy via the IPO Market</i></a> is now available as NBER Working Paper.</span>
+    </li>
+    <li class="home-news-item">
       <span class="home-news-date">May 2026:</span>
       <span>🚀 Shared <a href="https://github.com/xisun0/SpotPaper"><code>SpotPaper</code></a>, an agent skill for dataviz-ready paper briefs.</span>
     </li>

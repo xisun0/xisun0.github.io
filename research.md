@@ -51,11 +51,11 @@ nav_key: research
       <h3>Industrial Policy via the IPO Market</h3>
       <div class="paper-authors">with <a href="https://zhiguohe.net/">Zhiguo He</a>, <a href="https://www.business.uconn.edu/person/yiming-qian/">Yiming Qian</a>, and <a href="https://wangrenxuan.net/">Wang Renxuan</a></div>
       <ul class="paper-points">
-        <li>Examines how access to public equity markets can function as an instrument of industrial policy in China.</li>
-        <li>Shows how policy priorities derived from textual analysis help explain IPO activity, timing, and valuation.</li>
-        <li>Highlights how states can steer private capital through capital-market gatekeeping rather than only fiscal tools.</li>
+        <li>Studies how China uses access to public equity markets as an instrument of industrial policy.</li>
+        <li>Finds that policy-favored status, rather than industry Tobin’s Q, predicts IPO activity; favored industries had 287% more IPOs and 148% higher IPO proceeds over 2002–2022.</li>
+        <li>Shows that policy favor predicts a valuation premium that persists after listing.</li>
       </ul>
-      <div class="paper-links">Draft Available Upon Request</div>
+      <div class="paper-links"><a href="https://www.nber.org/papers/w35889">NBER Version</a> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7546843">SSRN</a></div>
     </div>
   </article>
 </div>
