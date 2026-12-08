@@ -157,6 +157,10 @@
         min-width: 0;
       }
 
+      .about-intro > h2:first-child {
+        margin-top: 0;
+      }
+
       .about-intro .home-title {
         margin-top: 0;
         margin-bottom: 0;
@@ -220,6 +224,42 @@
         gap: 0.4rem;
         align-items: start;
         margin: 0.5rem 0;
+      }
+
+      .home-news-item--past {
+        opacity: var(--news-opacity, 1);
+        transition: opacity 180ms ease;
+      }
+
+      .home-news-item--past:hover,
+      .home-news-item--past:focus-within {
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .home-news-item--past { transition: none; }
+      }
+
+      .home-news-divider {
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+        margin: 1.2rem 0 0.7rem;
+      }
+
+      .home-news-divider::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: rgba(66, 85, 99, 0.18);
+      }
+
+      .home-news-divider h3 {
+        margin: 0;
+        font-size: 0.8rem;
+        font-weight: 400;
+        letter-spacing: 0.06em;
+        color: #647580;
       }
 
       .home-news-date {
@@ -304,15 +344,6 @@
         position: relative;
       }
 
-      .paper-panel::after {
-        content: "";
-        position: absolute;
-        inset: 14px;
-        border: 1px solid rgba(24, 50, 69, 0.08);
-        border-radius: 16px;
-        pointer-events: none;
-      }
-
       .paper-panel--cn {
         background:
           linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.02)),
@@ -344,6 +375,7 @@
       }
 
       .paper-year {
+        font-style: italic;
         font-size: 0.9rem;
         opacity: 0.85;
       }
@@ -355,8 +387,58 @@
         aspect-ratio: 4 / 3;
         border-radius: 14px;
         background: rgba(255, 255, 255, 0.55);
-        border: 1px solid rgba(24, 50, 69, 0.10);
+        border: 0;
         overflow: hidden;
+      }
+
+      .paper-publication-visual {
+        position: relative;
+        z-index: 1;
+        aspect-ratio: 1 / 1;
+        margin: 0.85rem 0;
+      }
+
+      .paper-publication-visual .paper-figure {
+        position: absolute;
+        margin: 0;
+        border-radius: 3px;
+        background: #fff;
+      }
+
+      .paper-publication-cover {
+        inset: 0 auto auto 0;
+        width: 57%;
+        aspect-ratio: 615 / 922;
+      }
+
+      .paper-publication-chart {
+        right: 0;
+        bottom: 0;
+        width: 80%;
+        aspect-ratio: 140 / 112.5;
+        box-shadow: 0 7px 18px rgba(24, 50, 69, 0.14);
+      }
+
+      .paper-panel--cn .paper-publication-visual {
+        aspect-ratio: 1 / 1.05;
+      }
+
+      .paper-panel--cn .paper-publication-visual .paper-figure {
+        aspect-ratio: auto;
+      }
+
+      .paper-panel--cn .paper-figure-image {
+        height: auto;
+      }
+
+      .paper-publication-chart--portrait {
+        width: 54.4%;
+      }
+
+      .paper-publication-visual .paper-figure:focus-visible {
+        outline: 3px solid #183245;
+        outline-offset: 3px;
+        z-index: 3;
       }
 
       .paper-figure-image {
@@ -445,6 +527,9 @@
       }
 
       .paper-body h3 {
+        font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif;
+        font-size: 1.5rem;
+        text-wrap: balance;
         margin-top: 0;
         margin-bottom: 0.45rem;
         line-height: 1.28;
@@ -456,7 +541,9 @@
         color: #5f6973;
       }
 
-      .paper-points {
+      .main-content .paper-points {
+        font-size: 0.75rem;
+        line-height: 1.6;
         margin: 0.8rem 0 1rem 0;
         padding-left: 1.1rem;
       }
@@ -465,8 +552,33 @@
         margin: 0.3rem 0;
       }
 
+      .paper-authors {
+        font-size: 0.75rem;
+        margin-right: 20%;
+        text-align: right;
+      }
+
+      .paper-authors + .paper-links {
+        margin-top: 0.9rem;
+      }
+
+      .paper-links {
+        text-align: left;
+      }
+
       .paper-links a {
         font-weight: 600;
+      }
+
+      .paper-coverage {
+        font-size: 0.75rem;
+      }
+
+      .paper-coverage a {
+        color: inherit;
+        font-weight: 400;
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
       }
 
       .research-tags {

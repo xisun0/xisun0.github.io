@@ -8,9 +8,21 @@ nav_key: about
 
 <section class="about-hero">
   <div class="about-intro">
-    <h2 class="home-title">How Policy Presence Shapes Expectations, Markets, and Institutions</h2>
-  </div>
+    <h2>Research Areas</h2>
+    <ul>
+      <li>Chinese Economy &amp; Financial Markets</li>
+      <li>Computational Social Science</li>
+      <li>Economic &amp; Social World Models</li>
+    </ul>
 
+    <h2>How I Work</h2>
+    <ul>
+      <li>I care about questions grounded in real-world institutions.</li>
+      <li>I refine my thinking through conversations with people close to the setting.</li>
+      <li>I work in a fairly structured way and like to keep the research process neat and organized.</li>
+      <li>I want my work to be not only empirically credible, but also conceptually insightful.</li>
+    </ul>
+  </div>
   <aside class="about-side">
     <h2 class="about-name">Xi Sun · 孙溪</h2>
 
@@ -48,22 +60,17 @@ nav_key: about
         </span>
         <span>CV</span>
       </a>
+      <span class="profile-separator" aria-hidden="true">|</span>
+      <a class="profile-link profile-link--linkedin" href="https://www.linkedin.com/in/sun-xi/">
+        <span class="profile-link-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.75H4.98V9.2h2.95v9.55ZM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.3 10.85H15.8V14.1c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.51V9.2h2.83v1.3h.04c.39-.74 1.36-1.52 2.79-1.52 2.98 0 3.58 1.96 3.58 4.51v5.26Z"/>
+          </svg>
+        </span>
+        <span>LinkedIn</span>
+      </a>
     </div>
 
     <p class="about-contact">Email: <a href="mailto:sunxi@stanford.edu">sunxi@stanford.edu</a></p>
   </aside>
 </section>
-
-
-## Research Areas
-
-- Chinese financial markets
-- Computational social science
-- AI-augmented empirical methods
-
-## How I Work
-
-- I care about questions grounded in real-world institutions.
-- I refine my thinking through conversations with people close to the setting.
-- I work in a fairly structured way and like to keep the research process neat and organized.
-- I want my work to be not only empirically credible, but also conceptually insightful.
